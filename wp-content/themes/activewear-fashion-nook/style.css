@@ -1,0 +1,28 @@
+/*
+Theme Name: Activewear Fashion Nook
+Theme URI: https://thethemenook.com/free-themes/activewear-fashion/
+Author: The Theme Nook
+Author URI: https://thethemenook.com
+Description: Activewear Fashion Nook is a WooCommerce fashion store and WordPress block theme for online activewear brands, athleisure boutiques, fitness apparel stores, yoga clothing shops, and modern lifestyle brands building a stylish eCommerce store. With bright, energetic styling, clean modern layouts, and lifestyle-focused photography, it’s perfect for showcasing leggings, sports bras, matching workout sets, performance apparel, sneakers, accessories, and everyday athleisure collections. Built for the WordPress Site Editor, Activewear Fashion Nook includes beautiful patterns, flexible page layouts, and full WooCommerce support to help you create a polished online store with no code. Designed for brands that want to feel confident, modern, and effortlessly active, this theme blends ecommerce functionality with fresh, lifestyle-inspired design.
+Requires at least: 6.9
+Tested up to: 7.0
+Requires PHP: 7.0
+Version: 1.0.1
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Template: fashion-nook
+Text Domain: activewear-fashion-nook
+Tags: one-column, two-columns, three-columns, grid-layout, custom-colors, custom-menu, custom-logo, editor-style, featured-images, block-patterns, sticky-post, threaded-comments, translation-ready, wide-blocks, block-styles, style-variations, blog, e-commerce, full-site-editing
+*/
+
+body {
+	-webkit-font-smoothing: antialiased;
+}
+
+/*
+ * Link styles
+ */
+a {
+	text-decoration-thickness: 1px !important;
+	text-underline-offset: .2em;
+}
